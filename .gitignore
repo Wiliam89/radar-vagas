@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Segredos e credenciais: nunca no repositório
+.env
+.env.*
+credentials.json
+client_secret*.json
+token.json
+
+# Dados pessoais: ficam só na sua máquina e no GitHub Secrets
+perfil.local.yaml
+saida/
+*.log
+
+# Plano de estudo: cita empresas e processos seletivos
+PLANO.md
